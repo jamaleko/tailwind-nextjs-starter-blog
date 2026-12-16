@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   },
   description: siteMetadata.description,
   verification: {
-    google: 'hj-ffDvFbX00j3X4aomm-1n_yFHLV0mwmcT25bl9bxk',
+    google: 'R9aS9Mb0KpYgf0b8vwkcx9OaAFQ3HO--Nhkwzu1_RCE',
   },
   openGraph: {
     title: siteMetadata.title,
